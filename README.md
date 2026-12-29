@@ -23,7 +23,7 @@ I graduate in January 2027 and I'm looking for an internship, a first job, or a 
 ### Paper
 
 **Multiclass Network Intrusion Classification on the CIC-ToN-IoT Dataset Using Autoencoder and LightGBM**<br>
-First author, with Agung Toto Wibowo and I Wayan Palton Anuwiksa. We sorted more than 5.3 million network flows into 10 attack classes. Accepted at ICICyTA 2026 in Bali and due to appear in IEEE Xplore.
+First author, with Agung Toto Wibowo and I Wayan Palton Anuwiksa. We sorted more than 5.3 million network flows into 9 types of attack and normal traffic. Accepted at ICICyTA 2026 in Bali and due to appear in IEEE Xplore.
 
 ### Tools
 
