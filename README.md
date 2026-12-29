@@ -18,7 +18,7 @@ I graduate in January 2027 and I'm looking for an internship, a first job, or a 
 
 <img src="assets/rag.svg" width="32" align="top" alt=""> **Personal RAG Assistant** · [code](https://github.com/davuchrys/personal-rag-assistant) · [demo](https://personal-rag-assistant-naalyfeq8f4gyke2d4vspq.streamlit.app/)<br>Ask questions across 1,000+ documents and see where each answer came from.
 
-<img src="assets/pregbun.svg" width="32" align="top" alt=""> **Pregbun POS** · [code](https://github.com/davuchrys/kasir-gereja)<br>A cashier app for a church canteen. Two tablets use it daily, and it keeps working without internet.
+<img src="assets/pregbun.svg" width="32" align="top" alt=""> **Pregbun POS** · [code](https://github.com/davuchrys/kasir-gereja)<br>A cashier app for a church canteen. Two tablets run it every Sunday, and it keeps working without internet.
 
 ### Paper
 
