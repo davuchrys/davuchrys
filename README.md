@@ -1,4 +1,7 @@
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/level-still.svg">
 <img src="assets/level.svg" width="100%" alt="Pixel game animation. A small character in a yellow shirt runs through a level where each block is a step in Davu's career: data and automation intern (June 2025), network lab assistant (September 2025), AI analyst intern (July 2026), freelance web developer and full-stack developer (October 2026), and a first-author paper (December 2026). The level ends at graduation in January 2027.">
+</picture>
 
 Hi, I'm Davu. I'm in my final year of Informatics at Telkom University in Bandung, and I build web apps and AI tools that people use at work.
 
